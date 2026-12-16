@@ -24,4 +24,7 @@ turt.goto(50,90)
 turt.rt(30)
 turt.pendown()
 turt.fd(100)
+# wall of side of the side of the house
+turt.lt(10)
+turt.fd(100)
 turt.done()
